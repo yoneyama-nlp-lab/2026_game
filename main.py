@@ -155,7 +155,7 @@ async def main():
     life = max_life
 
     # 画像ファイル名
-    img_filename = str(randrange(1, 4)) + ".png"
+    img_filename = str(randrange(1, 5)) + ".png"
 
     # ゲーム開始
     while True:
@@ -235,7 +235,7 @@ async def main():
                     if event.key in [K_1, K_2, K_3, K_4]:
                         quiz_data = {}
                         # 画像ファイル名
-                        img_filename = str(randrange(1, 4)) + ".png"
+                        img_filename = str(randrange(1, 5)) + ".png"
 
                         if question_count == total_question_count:
                             game_screen = 'title'
@@ -250,7 +250,7 @@ async def main():
                     if event.key in [K_1, K_2, K_3, K_4]:
                         quiz_data = {}
                         # 画像ファイル名
-                        img_filename = str(randrange(1, 4)) + ".png"
+                        img_filename = str(randrange(1, 5)) + ".png"
 
                         if question_count == total_question_count:
                             game_screen = 'title'
