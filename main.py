@@ -146,7 +146,7 @@ async def main():
     )
 
     # 合計問題数
-    total_question_count = 3
+    total_question_count = 20
     # 問題数
     question_count = 0
 
